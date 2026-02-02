@@ -1,0 +1,5 @@
+{
+  "appId": "com.clinicalapp.app",
+  "appName": "ClinicalApp",
+  "webDir": "dist"
+}

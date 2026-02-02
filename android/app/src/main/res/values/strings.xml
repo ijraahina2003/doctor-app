@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ClinicalApp</string>
+    <string name="title_activity_main">ClinicalApp</string>
+    <string name="package_name">com.clinicalapp.app</string>
+    <string name="custom_url_scheme">com.clinicalapp.app</string>
+</resources>
